@@ -1,4 +1,4 @@
-FROM docker.io/vaultwarden/server:1.37.5
+FROM docker.io/vaultwarden/server:1.38.0
 
 # renovate-vre: datasource=github-releases packageName=dani-garcia/bw_web_builds
 ENV WEB_VERSION="v2026.11.5"
